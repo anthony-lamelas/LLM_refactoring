@@ -14,6 +14,7 @@ temp_refactored/
 *.exe
 *.out
 *.o
+r.raw
 
 # Results (optional - uncomment if you don't want to track these)
 # results/
